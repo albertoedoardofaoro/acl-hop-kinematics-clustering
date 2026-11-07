@@ -1,1 +1,1 @@
-# KACL20_ParsimoniousHMM
+acl-hop-kinematics-clustering
