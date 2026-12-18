@@ -1,6 +1,6 @@
 # Twenty years after ACL injury: static and dynamic clustering of one-leg hop kinematics
 
-R code for my master's thesis in Data Analytics for Business (Università Cattolica del Sacro Cuore, Milan, 2026). Supervisor: Prof. Alessia Pini; co-supervisor: Prof. Andrea Cappozzo.
+R code for my Master's Thesis in Data Analytics for Business (Università Cattolica del Sacro Cuore, Milan, 2026). Supervisor: Prof. Alessia Pini; co-supervisor: Prof. Andrea Cappozzo.
 
 ## The question
 
